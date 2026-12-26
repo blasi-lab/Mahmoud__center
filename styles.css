@@ -47,7 +47,7 @@ a{color:var(--brand)}
   background:linear-gradient(135deg,#0f766e 0%,#0b5c56 70%,#0a4f4a 100%);
   color:#fff;
 }
-.brand{display:flex;flex-direction:column;min-width:0;flex:1}
+.topbar .brand{display:flex;flex-direction:column;min-width:0;flex:1}
 .brand-name{font-size:19px;font-weight:800;letter-spacing:-.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand-sub{font-size:11.5px;font-weight:500;color:#bfe6e1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .iconbtn{
